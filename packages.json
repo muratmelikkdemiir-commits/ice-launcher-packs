@@ -21,27 +21,6 @@
           "text": "-Deneme Paketidir"
         }
       ]
-    },
-    {
-      "id": "korku-modui-v1",
-      "name": "Korku Moduı v1",
-      "description": "",
-      "version": "1.0.0",
-      "minecraft": "1.20.1",
-      "loader": "forge",
-      "loader_version": "47.4.29",
-      "manifest": "https://github.com/muratmelikkdemiir-commits/ice-launcher-packs/releases/download/korku-modui-v1-v1.0.0/manifest-db06d3a50ee6fe7f.json",
-      "manifest_sha256": "db06d3a50ee6fe7f5e4d7304c0c0bdea9d1bad8a92cb9298920d3fad1a0216e4",
-      "updated_at": "2026-12-28",
-      "total_size": 402293451,
-      "mod_count": 170,
-      "changelog": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-28",
-          "text": ""
-        }
-      ]
     }
   ]
 }
