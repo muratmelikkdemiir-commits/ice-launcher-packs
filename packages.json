@@ -21,6 +21,28 @@
           "text": "-Deneme Paketidir"
         }
       ]
+    },
+    {
+      "id": "korku-modu-v1",
+      "name": "Korku Modu v1",
+      "description": "ICE DYNAMICS: Korku Modu Paketi\n\nKaranlık çöktüğünde ve sis ormanı sardığında, hayatta kalmak için sadece elindeki fener yeterli olmayacak. Ice Dynamics, klasik hayatta kalma deneyimini tüyler ürperten bir atmosfere, öngörülemez yaratıklara ve psikolojik gerilime dönüştüren kapsamlı bir korku modu paketidir.\n\nÖne Çıkan Özellikler:\n\nDinamik Atmosfer ve Aydınlatma: Yoğun sis, zifiri karanlık geceler",
+      "version": "1.0.0",
+      "minecraft": "1.20.1",
+      "loader": "forge",
+      "loader_version": "47.4.29",
+      "cover": "https://github.com/muratmelikkdemiir-commits/ice-launcher-packs/releases/download/korku-modu-v1-v1.0.0/cover-b686b44bac136406.jpg",
+      "manifest": "https://github.com/muratmelikkdemiir-commits/ice-launcher-packs/releases/download/korku-modu-v1-v1.0.0/manifest-e95d740e334947d0.json",
+      "manifest_sha256": "e95d740e334947d0ece68faa673ccc7348d8a119d9038797268b7a9d2b5c7a77",
+      "updated_at": "2026-12-28",
+      "total_size": 402293636,
+      "mod_count": 170,
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "text": ""
+        }
+      ]
     }
   ]
 }
