@@ -5,16 +5,21 @@
       "id": "korku-v2",
       "name": "Korku v2",
       "description": "",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "minecraft": "1.20.1",
       "loader": "forge",
       "loader_version": "47.4.32",
-      "manifest": "https://github.com/muratmelikkdemiir-commits/ice-launcher-packs/releases/download/korku-v2-v1.0.2/manifest-2659ce672122b741.json",
-      "manifest_sha256": "2659ce672122b741e582aa63c3ad982de5c0eb572640ea3ed33a67f6d8273933",
+      "manifest": "https://github.com/muratmelikkdemiir-commits/ice-launcher-packs/releases/download/korku-v2-v1.0.3/manifest-c9a1a21756ad993f.json",
+      "manifest_sha256": "c9a1a21756ad993f5057ad44a683738666f4b256fbe2a513b07bbe76302f4aad",
       "updated_at": "2026-12-28",
       "total_size": 151895907,
       "mod_count": 44,
       "changelog": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-28",
+          "text": ""
+        },
         {
           "version": "1.0.2",
           "date": "2026-12-28",
