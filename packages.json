@@ -2,47 +2,6 @@
   "schema": 1,
   "packs": [
     {
-      "id": "korku-v2",
-      "name": "Korku v2",
-      "description": "",
-      "version": "1.0.4",
-      "minecraft": "1.20.1",
-      "loader": "forge",
-      "loader_version": "47.4.32",
-      "manifest": "https://github.com/muratmelikkdemiir-commits/ice-launcher-packs/releases/download/korku-v2-v1.0.4/manifest-5a854b20ded42a3f.json",
-      "manifest_sha256": "5a854b20ded42a3f84bd932606545e4fc062a5c2176b8fed32079130165edb27",
-      "updated_at": "2026-12-28",
-      "total_size": 154747026,
-      "mod_count": 45,
-      "changelog": [
-        {
-          "version": "1.0.4",
-          "date": "2026-12-28",
-          "text": ""
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-12-28",
-          "text": ""
-        },
-        {
-          "version": "1.0.2",
-          "date": "2026-12-28",
-          "text": ""
-        },
-        {
-          "version": "1.0.1",
-          "date": "2026-12-28",
-          "text": ""
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-12-28",
-          "text": ""
-        }
-      ]
-    },
-    {
       "id": "rp-v1",
       "name": "RP v1",
       "description": "",
