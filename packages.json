@@ -1,4 +1,26 @@
 {
   "schema": 1,
-  "packs": []
+  "packs": [
+    {
+      "id": "rp-v1",
+      "name": "RP V1",
+      "description": "",
+      "version": "1.0.0",
+      "minecraft": "1.21.1",
+      "loader": "neoforge",
+      "loader_version": "21.1.268",
+      "manifest": "https://github.com/muratmelikkdemiir-commits/ice-launcher-packs/releases/download/rp-v1-v1.0.0/manifest-c1e2805fc0b65372.json",
+      "manifest_sha256": "c1e2805fc0b65372c8ef3a62991601880003d95c618716e8f39fcbef62714361",
+      "updated_at": "2026-12-28",
+      "total_size": 303171304,
+      "mod_count": 108,
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "text": "-Deneme Paketidir"
+        }
+      ]
+    }
+  ]
 }
